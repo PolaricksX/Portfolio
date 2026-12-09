@@ -1,53 +1,130 @@
-name: "Your Name"
-initials: "YN"
-role: "Your role or area of study"
-location: "Your City, Country"
+name: "Xavier Mohammed"
+initials: "XM"
+role: "Computer Science student, John Abbott College"
+location: "Pointe-Claire, Quebec, Canada"
 availability: "Open to opportunities"
-intro: "I build thoughtful digital experiences and solve real-world problems with technology."
-email: "hello@example.com"
-github_url: "https://github.com/your-username"
-linkedin_url: "https://www.linkedin.com/in/your-profile"
+intro: "I build games, web apps and tools. I am a Computer Science student at John Abbott College in Quebec."
+email: "xaviermohammed312@gmail.com"
+github_url: "https://github.com/PolaricksX"
+linkedin_url: "https://www.linkedin.com/in/xavier-mohammed"
 
 about: >-
-  I’m a [student / recent graduate / professional] interested in [your field or
-  specialty]. I enjoy turning complex ideas into useful, clear, and considered
-  solutions.
+  I study Computer Science at John Abbott College. I am in my third year of the
+  Technical DEC in Computer Science Technology, and I finish in May 2027. I like
+  the part of the work where an idea becomes something people can use: a game
+  that feels good to play, a web app that is quick to learn, or a small tool that
+  saves time.
 about_extra: >-
-  Outside of my projects, I spend time [volunteering, mentoring, creating, or
-  another interest]. I’m always curious about what I can learn next.
+  Most of my work is team work. I built a rhythm game with a partner, and a game
+  store as a course project. I also worked in a warehouse, where I learned to
+  keep a fast pace and stay accurate.
 
 skills:
-  - "Add a technical skill"
-  - "Add a tool or technology"
-  - "Add a strength"
-  - "Add a relevant area of knowledge"
+  - "C#"
+  - "Java"
+  - "TypeScript"
+  - "Kotlin"
+  - "Jetpack Compose"
+  - "Python"
+  - "JavaScript"
+  - "HTML and CSS"
+  - "SQL"
+  - "Git and GitHub"
+  - "Jira"
+  - "Azure"
+  - "Object-oriented design"
+  - "Relational databases"
+  - "Supabase"
+  - "Machine learning basics"
 
 projects:
   - number: "01"
-    title: "Project One"
-    category: "Web application"
-    description: "What does this project do, who is it for, and what problem does it solve?"
-    stack: "Add the main technologies"
-    repository_url: "https://github.com/your-username/project-one"
+    title: "Rhythm Rivals"
+    category: "Game development, in progress"
+    description: >-
+      A browser rhythm game in the style of Guitar Hero. Notes move to a hit
+      line and you press the matching keys. It has hold notes, bonus notes, a
+      combo and health system, custom controls, pause and resume, and
+      beach-themed art. I built it with a partner, Vasken Poitras, in JavaScript
+      on HTML Canvas, with a custom game engine and automated tests.
+    stack: "JavaScript, HTML Canvas, custom game engine"
+    image: "/assets/img/rhythm-rivals-gameplay.webp"
+    image_alt: "Rhythm Rivals gameplay: four note lanes over a beach scene, with score, combo and health at the top."
+    repository_url: ""
     demo_url: ""
   - number: "02"
-    title: "Project Two"
-    category: "Technical project"
-    description: "Describe the context, your contribution, and one interesting detail."
-    stack: "Add the main technologies"
-    repository_url: "https://github.com/your-username/project-two"
+    title: "FitCheck"
+    category: "Android app"
+    description: >-
+      An Android wardrobe app. You catalog clothes with photos, categories,
+      colors and tags, build and save outfits, track laundry and wear history,
+      and get clean-clothing suggestions that work offline. Optional Google
+      sign-in adds AI styling tips and garment details from photos through a
+      Supabase gateway. Built with Kotlin, Jetpack Compose and a local Room
+      database.
+    stack: "Kotlin, Jetpack Compose, Room, Supabase"
+    image: "/assets/img/fitcheck-outfits.webp"
+    image_alt: "FitCheck outfits screen with a search bar, filter chips and a grid of saved outfits."
+    image_portrait: true
+    gallery:
+      - image: "/assets/img/fitcheck-closet.webp"
+        alt: "FitCheck closet screen with a grid of clothing items and clean status."
+      - image: "/assets/img/fitcheck-closet-dark.webp"
+        alt: "FitCheck closet screen in the dark theme."
+      - image: "/assets/img/fitcheck-add-garment.webp"
+        alt: "FitCheck add garment form with a photo, name, category and color."
+    repository_url: ""
     demo_url: ""
   - number: "03"
-    title: "Project Three"
-    category: "Independent or school project"
-    description: "Share the value this project brings and what you learned while building it."
-    stack: "Add the main technologies"
-    repository_url: "https://github.com/your-username/project-three"
+    title: "IndieGameHub"
+    category: "Web 1 final project"
+    description: >-
+      A game store front end in the style of Steam. You make a profile, browse
+      and search the catalog, add games to a library, and see playtime and
+      recent activity. Game data comes from the RAWG API. Profile and library
+      data stay in the browser. "Play Game" is a simulation that adds playtime.
+    stack: "HTML, CSS, JavaScript, jQuery, RAWG API"
+    image: "/assets/img/indiegamehub-store.webp"
+    image_alt: "IndieGameHub game store page with a search bar and a grid of games such as Grand Theft Auto V and Portal 2."
+    repository_url: "https://github.com/PolaricksX/Web-1-IndieGameHub-Final-Project-2025"
+    demo_url: ""
+  - number: "04"
+    title: "ChopChop"
+    category: "Team project, C# and React"
+    description: >-
+      A meal planning app for the kitchen. My team built it as a set of .NET
+      services: pantry, recipes, meal planner, cookbook, equipment and AI recipe
+      generation, with a React web client. It uses SQL Server, RabbitMQ and
+      Auth0, and each service owns its own tables.
+    stack: "C#, .NET, React, SQL Server, RabbitMQ, Auth0"
+    image: "/assets/img/chopchop-mascot.jpg"
+    image_alt: "Choppy, the ChopChop mascot: a smiling cartoon cleaver with a chef hat and an apron, in a kitchen."
+    image_fill: true
+    repository_url: "https://github.com/PolaricksX/ChopChop"
+    demo_url: ""
+  - number: "05"
+    title: "Password Manager"
+    category: "Security course project"
+    description: >-
+      A password manager for Windows, written in Python. It has a dark window
+      and a text menu, and both use one encrypted vault file. It makes strong
+      random passwords, rates password strength, keeps an audit log, and locks
+      itself after five minutes with no activity. It has unit tests.
+    stack: "Python, encrypted vault, unit tests"
+    image: "/assets/img/passwordmanager-hero.jpg"
+    image_alt: "Password Manager hero image: a glowing vault door with a shield and a key, on a dark blue background."
+    image_fill: true
+    repository_url: "https://github.com/PolaricksX/PasswordManager"
     demo_url: ""
 
 highlights:
-  - title: "Hackathons & achievements"
-    description: "Add an award, event, presentation, or milestone worth highlighting."
-  - title: "Community & interests"
-    description: "Share volunteer work, leadership, creative work, or an interest relevant to your goals."
+  - title: "Work experience"
+    description: >-
+      Warehouse Associate at Mirdo Importations, 2022 to 2023. I moved 5 to 10
+      large orders a day with a team of 4, and kept safety and accuracy first.
+  - title: "Community service and interests"
+    description: >-
+      I did about 40 hours of community service in high school. I also play
+      rhythm games and listen to music, and that interest led me to build
+      Rhythm Rivals.
 pitch_url: ""

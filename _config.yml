@@ -1,7 +1,7 @@
-title: "Your Name — Portfolio"
-description: "A portfolio of projects, skills, and experience."
-url: ""
-baseurl: ""
+title: "Xavier Mohammed — Portfolio"
+description: "Computer Science student at John Abbott College. Games, web apps and tools."
+url: "https://polaricksx.github.io"
+baseurl: "/Portfolio"
 markdown: kramdown
 permalink: pretty
 
