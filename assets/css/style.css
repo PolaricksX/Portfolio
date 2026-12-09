@@ -268,7 +268,10 @@ h1 > span:first-of-type {
 }
 
 .hero-photo {
+  width: 100%;
+  max-width: 360px;
   margin: 0;
+  justify-self: end;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--paper-deep);
