@@ -278,7 +278,7 @@ h1 > span:first-of-type {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 366 / 400;
   object-fit: cover;
 }
 
